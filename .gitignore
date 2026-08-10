@@ -1,0 +1,8 @@
+# Large source video — the 611 MB master, kept locally only (exceeds GitHub's 100 MB limit)
+Randy - 6 web.m4s
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
